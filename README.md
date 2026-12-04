@@ -77,8 +77,8 @@ int main() {
 
 
 ## Output:
-<img width="893" height="490" alt="image" src="https://github.com/user-attachments/assets/3c61832e-4794-4e13-9a64-378c84ba756f" />
 
+<img width="757" height="297" alt="WhatsApp Image 2026-12-04 at 9 59 36 AM" src="https://github.com/user-attachments/assets/8dc581a4-d4d7-43c2-84b7-940eaa304ecb" />
 
 ## Result:
 The program is executed successfully.
